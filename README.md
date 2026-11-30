@@ -18,7 +18,7 @@ CSS files are available in French, English, Spanish, Greek, Arabic, Portuguese, 
 
 ### WebExtension
 
-Either you're using [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/a11ycss/), [Edge](https://microsoftedge.microsoft.com/addons/detail/a11ycss/lkehmahcnhddkdaemngepjckgcjnidpe) or [Chrome](https://chrome.google.com/webstore/detail/a11ycss/iolfinldndiiobhednboghogkiopppid?hl=en), you're invited to install and use [a11y.css's webextension — which has its own repository](https://github.com/ffoodd/a11y.css-webextension).
+Either you're using [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/a11ycss/), [Edge](https://microsoftedge.microsoft.com/addons/detail/a11ycss/lkehmahcnhddkdaemngepjckgcjnidpe) or [Chrome](https://chrome.google.com/webstore/detail/a11ycss/iolfinldndiiobhednboghogkiopppid?hl=en), you're invited to install and use [a11y.css's webextension — which has its own repository](https://codeberg.org/ffoodd/a11y.css-webextension).
 
 It provides some nice features not included in the main CSS file (for now), such as:
 
@@ -35,4 +35,4 @@ As a WebExtension, it also enables to:
 
 ## Contribution & customisation
 
-If you want to get involved in this project, be sure to [take a look at its wiki](https://github.com/ffoodd/a11y.css/wiki).  I'll be pleased to read your issues or pull requests!
+If you want to get involved in this project, be sure to [take a look at its wiki](https://codeberg.org/ffoodd/a11y.css/wiki).  I'll be pleased to read your issues or pull requests!
