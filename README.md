@@ -1,9 +1,10 @@
 a11y.css
 ========
 
-Pronounced *Alix*. Because it’s simpler.
+> [!WARNING]
+> This repository moved to [Codeberg](https://codeberg.org/ffoodd/a11y.css).
 
-[![GitHub version](https://badge.fury.io/gh/ffoodd%2Fa11y.css.svg)](https://badge.fury.io/gh/ffoodd%2Fa11y.css)
+Pronounced *Alix*. Because it’s simpler.
 
 ## Introduction
 
