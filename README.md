@@ -4,6 +4,8 @@ a11y.css
 > [!WARNING]
 > This repository moved to [Codeberg](https://codeberg.org/ffoodd/a11y.css).
 
+---
+
 Pronounced *Alix*. Because it’s simpler.
 
 ## Introduction
